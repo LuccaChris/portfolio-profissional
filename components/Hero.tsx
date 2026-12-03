@@ -69,7 +69,7 @@ export default function Hero({
           <img
             className="hero-photo"
             src={heroPhoto}
-            alt="Ilustração de uma profissional fictícia, sem referência a pessoa real"
+            alt="Retrato gerado por IA de uma profissional fictícia"
           />
 
           <p className="script hero-script">
